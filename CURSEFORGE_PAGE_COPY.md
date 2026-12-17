@@ -2,6 +2,7 @@
 
 - **Addon:** **ForeverCrest** (`/fc`) — Standalone Module #7 of the **IllusoryBias** WoW: Forever Suite
 - **Target Game:** **World of Warcraft: Forever (`1.60.1` / `Interface 16001`)** *(exclusively)*
+- **CurseForge Project:** [`https://www.curseforge.com/wow/addons/forevercrest`](https://www.curseforge.com/wow/addons/forevercrest) (**Project ID: `1882728`**)
 - **GitHub Repository:** `https://github.com/illusorybias/ForeverCrest`
 - **License & Compliance:** **100% Free Forever (MIT)** • **Blizzard TOS-Compliant** • Zero paywalls/ads/donation popups • Zero custom in-game scripts • Zero runtime HTTP
 
@@ -102,8 +103,8 @@ Run any module standalone or combine them seamlessly inside **WOWEngine**:
 - **[ForeverWaves](https://www.curseforge.com/wow/addons/foreverwaves)** (`CF 1870035`) — Multi-Alt Wave Planner & Gantt Chart
 - **[ForeverPort](https://www.curseforge.com/wow/addons/foreverport)** (`CF 1874018`) — Scroll of Liminal Passage Arcane Inn Network & Mage Portal Sellers
 - **[ForeverBarker](https://www.curseforge.com/wow/addons/foreverbarker)** (`CF 1874152`) — Bank Barker, Enchanter, Lockpicking & Master Crafter Cooldown Marketplace
-- **[ForeverSense](https://www.curseforge.com/wow/addons/foreversense)** — Smart Mining ↔ Herbalism Dual-Gatherer Tracking Swapper (9 Safety Pause Gates)
-- **ForeverCrest** *(this addon!)* — Hidden Crest of Lordaeron Detector for Ruins of Lordaeron
+- **[ForeverSense](https://www.curseforge.com/wow/addons/foreversense)** (`CF 1881811`) — Universal Multi-Tracker Cycler & 1-Click Icon Strip (Mining, Herbs, Hunter, Dwarf Treasure, Paladin/Undead, Warlock & Druid)
+- **[ForeverCrest](https://www.curseforge.com/wow/addons/forevercrest)** (`CF 1882728`, *this addon!*) — Hidden Crest of Lordaeron Detector for Ruins of Lordaeron
 ```
 
 ---
@@ -119,7 +120,7 @@ Run any module standalone or combine them seamlessly inside **WOWEngine**:
 | **Game Version** | `World of Warcraft: Forever — 1.60.1` (`Interface 16001` exclusively) |
 | **License** | `MIT` (100% Free Forever) |
 | **Source / Issues** | `https://github.com/illusorybias/ForeverCrest` / `https://github.com/illusorybias/ForeverCrest/issues` |
-| **Optional Suite Cross-Links (Author UI Relations)** | `WOWEngine` (`1834847`), `Snuggies` (`1854001`), `ForeverWaves` (`1870035`), `ForeverPort` (`1874018`), `ForeverBarker` (`1874152`), `ForeverSense` |
+| **Optional Suite Cross-Links (Author UI Relations)** | `WOWEngine` (`1834847`), `Snuggies` (`1854001`), `ForeverWaves` (`1870035`), `ForeverPort` (`1874018`), `ForeverBarker` (`1874152`), `ForeverSense` (`1881811`) |
 
 ---
 

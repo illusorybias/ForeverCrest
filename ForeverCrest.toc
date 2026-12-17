@@ -10,7 +10,7 @@
 ## SavedVariablesPerCharacter: ForeverCrestCharDB
 ## OptionalDeps: WOWEngine
 ## AddonCompartmentFunc: ForeverCrest_OnAddonCompartmentClick
-## X-Curse-Project-ID: PENDING_CF_ID
+## X-Curse-Project-ID: 1882728
 
 IllusoryBiasHub.lua
 ForeverCrestCore.lua

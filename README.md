@@ -1,8 +1,11 @@
 # ForeverCrest — Crest of Lordaeron Detector (WoW: Forever 1.60.1)
 
-[![WoW: Forever](https://img.shields.io/badge/WoW%3A%20Forever-1.60.1%20(16001)-00aeff)](https://github.com/illusorybias/ForeverCrest) [![Blizzard TOS](https://img.shields.io/badge/Blizzard%20TOS-100%25%20Compliant-10B981)](LICENSE) [![License: MIT](https://img.shields.io/badge/License-MIT-f5a623)](LICENSE)
+[![WoW: Forever](https://img.shields.io/badge/WoW%3A%20Forever-1.60.1%20(16001)-00aeff)](https://github.com/illusorybias/ForeverCrest) [![CurseForge](https://img.shields.io/badge/CurseForge-1882728-F16436)](https://www.curseforge.com/wow/addons/forevercrest) [![Blizzard TOS](https://img.shields.io/badge/Blizzard%20TOS-100%25%20Compliant-10B981)](LICENSE) [![License: MIT](https://img.shields.io/badge/License-MIT-f5a623)](LICENSE)
 
 **ForeverCrest** is a 100% free, MIT-licensed, Blizzard TOS-compliant detector, sound alert, pulsing Minimap shield marker, and party-synced 5-spot checklist HUD for the hidden **Crest of Lordaeron** inside the **Ruins of Lordaeron** dungeon (`instanceID 2999`) — built exclusively for **World of Warcraft: Forever (`1.60.1` / `Interface 16001`)** by **IllusoryBias**.
+
+- **CurseForge:** [ForeverCrest (`CF 1882728`)](https://www.curseforge.com/wow/addons/forevercrest)
+- **GitHub:** [illusorybias/ForeverCrest](https://github.com/illusorybias/ForeverCrest)
 
 ## Key Features
 

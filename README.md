@@ -9,7 +9,7 @@
 
 ## Key Features
 
-- **Strict Dungeon Gate (`0.00 ms` Dormant Everywhere Else):** Activates automatically ONLY inside **Ruins of Lordaeron** (`instanceID 2999`) for characters who haven't completed `Crest of Lordaeron` (Alliance `95189` / Horde `95204`), plus an optional **Party Helper Mode** (`/fc helper`) for veterans helping party members!
+- **Strict Dungeon Gate (`0.00 ms` Dormant Everywhere Else):** Activates automatically ONLY inside **Ruins of Lordaeron** (`instanceID 2999`) — active by default even after completing `Crest of Lordaeron` (Alliance `95189` / Horde `95204`) so veterans can help party members, with automatic dungeon-scoped `SoftTargetInteract` CVar management (`autoSoftInteract`) and a 1-click **`Found Shield Here! (Mark & Ping)`** visual-spot fallback on the HUD!
 - **5-Layer `100%` Blizzard TOS-Safe `16001` Detection:**
   1. **Soft-Interact Auto-Detect (`PLAYER_SOFT_INTERACT_CHANGED`):** Catches `"Crest of Lordaeron"` automatically within ~15–20 yds without even mousing over it (and auto-captures live `GameObject` ID from `UnitGUID("softinteract")`).
   2. **Long-Range Mouseover Sweep (`TooltipDataProcessor` / `GameTooltip`):** Sweeping your cursor across dark walls, towers, or crypts alerts immediately from long range.
@@ -24,7 +24,8 @@
 - `/fc` or `/forevercrest` — Open ForeverCrest Settings & Quest Status
 - `/fc toggle` — Show or Hide the 5-Spot Checklist HUD
 - `/fc test` — Preview sound alert, pulsing Minimap shield & 5-Spot HUD anywhere
-- `/fc helper` — Toggle Party Helper Mode (stay active after quest is completed)
+- `/fc status` (or `/fc diag`) — Print live dungeon/quest/CVar/unit diagnostic state
+- `/fc helper` — Toggle Stay Active After Quest Completed (default ON)
 - `/fc reset` — Reset HUD position & 5-spot checklist
 - `/fc guide` — Open the 4-Step Interactive Quick-Start Guide
 - `/fc theme` — Switch IllusoryBias Navy & Gold / Standard WoW theme

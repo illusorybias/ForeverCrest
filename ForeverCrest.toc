@@ -2,7 +2,7 @@
 ## Title: |cff00aeffForeverCrest|r |cfff5a623[WoW Forever - IllusoryBias]|r
 ## Notes: Automatic 5-layer detector, loud sound alert, pulsing Minimap shield marker & party-synced 5-spot checklist HUD for the hidden Crest of Lordaeron inside Ruins of Lordaeron (instance 2999). Dormant (0.00 ms) everywhere else. Exclusively for WoW: Forever (1.60.1 / Interface 16001). By IllusoryBias.
 ## Author: IllusoryBias
-## Version: 1.0.0
+## Version: 1.0.0.01
 ## Group: WOWEngine
 ## Category: Dungeons & Raids
 ## IconTexture: Interface\AddOns\ForeverCrest\Media\ForeverCrest-Icon
